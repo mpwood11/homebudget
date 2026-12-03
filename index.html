@@ -6,6 +6,15 @@
   <title>HomeBudget</title>
   <script>window.__dbp = new Promise(function (r) { window.__dbres = r }); window.claude = { use: function (n) { return n === "db" ? window.__dbp : Promise.resolve(null) } };</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="HomeBudget">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
   <style>
@@ -1544,6 +1553,7 @@ render(); initSync();
       } catch (e) { window.__dbres(null) }
     }
   </script>
+<script>if ("serviceWorker" in navigator) { window.addEventListener("load", function () { try { navigator.serviceWorker.register("sw.js").catch(function () { }) } catch (e) { } }) }</script>
 </body>
 
 </html>
